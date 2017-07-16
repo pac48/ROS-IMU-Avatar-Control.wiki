@@ -22,7 +22,7 @@ roslaunch skeleton skeleton.launch
 
 ### Quatmath.py 
 
-## Skeleton_node.py
+## Blender
 
 ## Other Packages
 
