@@ -1,6 +1,7 @@
 ## Welcome to the ROS-IMU-Avatar-Control wiki!
 ![Banner](https://preview.ibb.co/ih5ANv/eyes2.png)
-The render above was done with Blender and a little help from Gimp
+
+The render above was done with Blender and a little help from Gimp.
 
 ## Getting Started
 
